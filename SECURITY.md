@@ -1,6 +1,6 @@
 # Security Policy
 
-`open-stellar-passport` is a hackathon/testnet project whose value rests entirely
+`stellardefix` is a hackathon/testnet project whose value rests entirely
 on cryptographic trust. We take soundness issues seriously and document the
 current trust assumptions honestly below.
 
