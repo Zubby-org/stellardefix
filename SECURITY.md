@@ -1,6 +1,6 @@
 # Security Policy
 
-open-stellar-passport is a research prototype for zero-knowledge credential and
+stellardefix is a research prototype for zero-knowledge credential and
 Stellar/Soroban payment-gating flows. Please report potential vulnerabilities
 privately before publishing details.
 
@@ -22,7 +22,7 @@ Do not use real funds or private production identity material with this project.
 
 Preferred channel: open a private GitHub security advisory for this repository:
 
-https://github.com/Bitcoindefi/open-stellar-passport/security/advisories/new
+https://github.com/devzubby/stellardefix/security/advisories/new
 
 If private reporting is not available, open a minimal public issue asking for a
 secure contact path. Do not include exploit details, proof material, private

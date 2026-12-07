@@ -34,7 +34,7 @@ The table below is the original shot list (kept for reference).
 | 4 | 0:58–1:18 | Step 3 — Pay within / over cap | "Now the x402 gate. A payment within the proven cap is authorized — over it, denied. The balance itself is never revealed; only the proof that it covered the amount." |
 | 5 | 1:18–1:33 | Step 4 — **Replay a spent passport** → NullifierUsed | "Each passport burns a one-time nullifier. Replaying a spent proof is rejected on-chain — anti-replay and anti-Sybil, enforced by the contract." |
 | 6 | 1:33–1:55 | Scroll to **Under the hood** | "Under the hood: a ~9.6k-constraint Circom circuit, and two contracts deployed on Stellar testnet — the BN254 verifier and the stateful validator that stores nullifiers and writes attestations." |
-| 7 | 1:55–2:10 | End card: repo URL | "It reuses Nethermind's verifier and targets ERC-8004 for agent identity. Open source — github.com/leocagli/open-stellar-passport. Thanks for watching." |
+| 7 | 1:55–2:10 | End card: repo URL | "It reuses Nethermind's verifier and targets ERC-8004 for agent identity. Open source — github.com/devzubby/stellardefix. Thanks for watching." |
 
 ## Tips
 - Keep it under 3 minutes (DoraHacks requirement).

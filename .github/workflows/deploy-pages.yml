@@ -34,8 +34,8 @@ jobs:
       - run: npm ci
       - name: Build
         env:
-          # served from https://leocagli.github.io/open-stellar-passport/
-          VITE_BASE: /open-stellar-passport/
+          # served from https://devzubby.github.io/stellardefix/
+          VITE_BASE: /stellardefix/
         run: npm run build
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

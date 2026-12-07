@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Build whisper.cpp in WSL and transcribe the voiceover to JSON (segment timestamps).
 set -uo pipefail
-WIN="/mnt/c/Users/usuario/OneDrive/Documentos/ZK STELLAR/open-stellar-passport"
+WIN="/mnt/c/Users/usuario/OneDrive/Documentos/ZK STELLAR/stellardefix"
 WAV="$WIN/build/narration16k.wav"
 OUT="$WIN/build/narration"   # whisper appends .json
 W="$HOME/whisper.cpp"
