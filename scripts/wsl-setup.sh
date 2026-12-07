@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Idempotent WSL toolchain setup + verification for open-stellar-passport.
+# Idempotent WSL toolchain setup + verification for stellardefix.
 set -uo pipefail
 
 source "$HOME/.cargo/env" 2>/dev/null || true

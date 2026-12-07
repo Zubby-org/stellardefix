@@ -39,7 +39,7 @@ import {
 } from "./lib/passport";
 
 const EXPLORER = (id: string) => `https://stellar.expert/explorer/testnet/contract/${id}`;
-const REPO = "https://github.com/leocagli/open-stellar-passport";
+const REPO = "https://github.com/devzubby/stellardefix";
 const toStroops = (xlm: number) => BigInt(Math.round(xlm * 1e7)).toString();
 const SPEND_CAP_MIN = 5;
 const SPEND_CAP_MAX = 500;
