@@ -1,7 +1,7 @@
-# Copilot Code Review Instructions — open-stellar-passport
+# Copilot Code Review Instructions — stellardefix
 
 ## Project overview
-open-stellar-passport is a TypeScript/Node.js service managing AI agent identity on Stellar.
+stellardefix is a TypeScript/Node.js service managing AI agent identity on Stellar.
 It handles passport issuance, credential management, revocation, and Soroban contract interaction.
 Tests use Vitest. Rust smart contracts live under `contracts/`.
 
