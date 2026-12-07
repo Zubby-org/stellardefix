@@ -37,7 +37,7 @@
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
-    "url": "https://github.com/leocagli/open-stellar-passport.git",
+    "url": "https://github.com/devzubby/stellardefix.git",
     "directory": "sdk"
   },
   "keywords": [
@@ -50,7 +50,6 @@
     "agent-passport",
     "x402"
   ],
-  "author": "Leo Cagli",
   "engines": {
     "node": ">=20"
   }
