@@ -4,7 +4,7 @@
 set -uo pipefail
 source "$HOME/.cargo/env"
 
-WIN="/mnt/c/Users/usuario/OneDrive/Documentos/ZK STELLAR/open-stellar-passport"
+WIN="/mnt/c/Users/usuario/OneDrive/Documentos/ZK STELLAR/stellardefix"
 WASM="$WIN/contracts/validator-wasm/agent_passport_validator.wasm"
 VERIFIER=$(tr -d '\r\n' < "$WIN/deploy/verifier-contract-id.txt")
 DEPLOYER=$(tr -d '\r\n' < "$WIN/deploy/deployer.txt")
