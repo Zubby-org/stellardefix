@@ -1,6 +1,6 @@
 pragma circom 2.2.2;
 
-// Agent Passport — the core ZK circuit of open-stellar-passport.
+// Agent Passport — the core ZK circuit of stellardefix.
 //
 // Proves, WITHOUT revealing the operator's identity or balance, that:
 //   1. The operator's identity commitment is in the registry of attested
