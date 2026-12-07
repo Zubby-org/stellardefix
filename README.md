@@ -1,24 +1,26 @@
-# 🛂 StellarDefix
+# StellarDefix
 
-**A zero-knowledge "passport" that lets autonomous AI agents pay — without doxxing their owner or exposing their balance.**
+**A privacy-preserving authorization prototype for AI-agent payments on Stellar.**
 
-Built for the [Stellar Hacks: Real-World ZK](https://dorahacks.io/hackathon/stellar-hacks-zk) hackathon. A trust layer for agent-commerce hubs on Stellar.
+StellarDefix combines client-side Groth16 proofs with Soroban verification to check registry membership and a spending limit while keeping the operator's identity, full balance, and proof path private.
 
-### Repository: **[devzubby/stellardefix](https://github.com/devzubby/stellardefix)**
-
-Generates a real Groth16 proof in your browser and verifies it on the deployed Stellar testnet contract — no wallet, no signup.
+Built for the [Stellar Hacks: Real-World ZK](https://dorahacks.io/hackathon/stellar-hacks-zk) hackathon, the project demonstrates a trust layer for agent-commerce flows on Stellar. Its browser demo generates a proof locally and verifies it on Stellar Testnet.
 
 ![Agent Passport — live demo: client-side ZK proof verified on-chain in Soroban](docs/hero.png)
 
-> Live demo: real in-browser Groth16 proving → real on-chain verification → x402 payment gate. Run it with `cd frontend && npm install && npm run dev`.
+> **Run the demo:** `cd frontend && npm install && npm run dev`. The current flow demonstrates browser-based proving, testnet verification, and an x402 payment gate.
 
-🎬 **Demo video** (2:02, ElevenLabs voiceover + synced captions): [narrated](docs/demo-narrated.mp4) · [silent](docs/demo.mp4) — built with Remotion in [video/](video/), script in [docs/VIDEO.md](docs/VIDEO.md)
+**Demo video:** [narrated](docs/demo-narrated.mp4) · [silent](docs/demo.mp4) · [production notes](docs/VIDEO.md)
+
+## Value to Stellar builders
+
+StellarDefix provides an inspectable example of privacy-preserving credentials, replay protection, and spend-cap checks implemented with Soroban and zero-knowledge proofs. The testnet contracts and reproducible scripts give developers a concrete starting point for evaluating agent-payment policies. This is a prototype; review the circuits, setup, registry assumptions, contracts, and dependencies before any production use.
 
 ---
 
-## 🔗 On-chain proof (Stellar testnet)
+## On-chain proof (Stellar Testnet)
 
-Not a mock — a real ZK proof was verified and an attestation **minted on-chain**. Everything here is independently verifiable on [stellar.expert](https://stellar.expert/explorer/testnet):
+The testnet demonstration verifies a ZK proof and mints an attestation on-chain. The contract addresses and transactions can be independently inspected on [stellar.expert](https://stellar.expert/explorer/testnet):
 
 | | Address / tx | Explorer |
 |---|---|---|
@@ -44,16 +46,11 @@ node scripts/smoke-onchain.mjs          # fresh proof verifies · replay rejecte
 
 ---
 
-## The problem (it bleeds money *and* identity today)
+## Problem
 
-AI agents are starting to pay for things autonomously (x402). To let an agent transact, today you do one of two dangerous things:
+Agent-payment systems need to limit what an agent can authorize while giving services enough assurance to apply their policies. Giving an agent broad access to keys or balances increases the impact of compromise. Centralized identity checks can introduce additional privacy and data-retention concerns.
 
-1. **Hand it keys or your full balance** → if the agent is compromised, you lose everything (money loss).
-2. **KYC the operator into a central database** → another honeypot that gets breached (identity loss — see the 2025 exchange KYC leaks).
-
-And agents get **impersonated and Sybil-farmed**. There's no way to know an agent is backed by a real, solvent, authorized human *without* revealing who they are or how much they hold.
-
-Every existing "agent passport" (SelfClaw, risotto-passport, World ID + AgentKit…) lives on EVM/Solana, verifies identity **off-chain** via an external service, only proves personhood **once**, and **never gates the actual payment with proof-of-funds**. None are on Stellar.
+StellarDefix explores whether zero-knowledge proofs and Soroban policy checks can verify selected claims—such as registry membership and an approved spending limit—without publishing the operator's identity or full balance.
 
 ## The solution
 
