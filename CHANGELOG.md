@@ -19,7 +19,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.0.0] - 2025-02-14
 
 ### Added
-- Initial release of Open Stellar Passport.
+- Initial release of StellarDefix.
 - Groth16 ZK circuits for agent identity and proof-of-funds.
 - Soroban contracts for proof verification and attestation registry.
 - TypeScript SDK for client-side proving and contract interaction.
