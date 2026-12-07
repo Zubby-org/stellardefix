@@ -10,7 +10,7 @@ STELLAR_NETWORK ?= testnet
 STELLAR_SOURCE ?=
 STELLAR_ADMIN ?=
 POT14 ?= $(BUILD_DIR)/pot14_final.ptau
-ZKEY_ENTROPY ?= open-stellar-passport-local-build
+ZKEY_ENTROPY ?= stellardefix-local-build
 
 .PHONY: help check-build-tools npm-ci prepare-committed-zk verify-committed-zk build-circuit circuit-setup build-contracts build-contracts-stellar build-verifier-contract gen-bindings deploy-verifier deploy-validator clean-build
 
