@@ -1,5 +1,5 @@
 {
-  "name": "open-stellar-passport",
+  "name": "stellardefix",
   "version": "1.0.0",
   "description": "Zero-knowledge Agent Passport for privacy-preserving autonomous payments on Stellar.",
   "engines": {
@@ -18,7 +18,6 @@
     "agent-passport",
     "x402"
   ],
-  "author": "Leo Cagli",
   "license": "Apache-2.0",
   "type": "commonjs",
   "dependencies": {
@@ -30,7 +29,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/leocagli/open-stellar-passport.git"
+    "url": "https://github.com/devzubby/stellardefix.git"
   },
   "devDependencies": {
     "vitest": "^5.1.1",
