@@ -57,10 +57,10 @@ const EndCard: React.FC = () => {
       >
         <Shield size={46} />
       </div>
-      <div style={{ color: "#fff", fontSize: 56, fontWeight: 800, letterSpacing: "-0.03em" }}>Agent Passport</div>
+      <div style={{ color: "#fff", fontSize: 56, fontWeight: 800, letterSpacing: "-0.03em" }}>StellarDefix</div>
       <div style={{ color: "#bdbdbd", fontSize: 22 }}>ZK-gated agent payments on Stellar · open source</div>
       <div style={{ color: "#fdda24", fontSize: 17, fontFamily: "Inconsolata, monospace", letterSpacing: "0.02em" }}>
-        github.com/leocagli/open-stellar-passport
+        github.com/devzubby/stellardefix
       </div>
     </AbsoluteFill>
   );
