@@ -5,7 +5,7 @@ source "$HOME/.cargo/env"
 
 WIN="/mnt/c/Users/usuario/OneDrive/Documentos/ZK STELLAR"
 WASM="$HOME/zk/out/circom_groth16_verifier.wasm"
-OUTDIR="$WIN/open-stellar-passport/deploy"
+OUTDIR="$WIN/stellardefix/deploy"
 mkdir -p "$OUTDIR"
 
 # Identity (generate + fund via friendbot if not present)
