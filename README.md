@@ -1,10 +1,10 @@
-# 🛂 open-stellar-passport
+# 🛂 StellarDefix
 
 **A zero-knowledge "passport" that lets autonomous AI agents pay — without doxxing their owner or exposing their balance.**
 
-Built for the [Stellar Hacks: Real-World ZK](https://dorahacks.io/hackathon/stellar-hacks-zk) hackathon. The trust layer that [Open-Stellar](https://github.com/leocagli/Open-Stellar) (and any agent-commerce hub on Stellar) was missing.
+Built for the [Stellar Hacks: Real-World ZK](https://dorahacks.io/hackathon/stellar-hacks-zk) hackathon. A trust layer for agent-commerce hubs on Stellar.
 
-### ▶ Live demo: **https://bitcoindefi.github.io/open-stellar-passport/**
+### Repository: **[devzubby/stellardefix](https://github.com/devzubby/stellardefix)**
 
 Generates a real Groth16 proof in your browser and verifies it on the deployed Stellar testnet contract — no wallet, no signup.
 

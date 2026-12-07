@@ -4,7 +4,7 @@
 set -euo pipefail
 source "$HOME/.cargo/env"
 
-WIN="/mnt/c/Users/usuario/OneDrive/Documentos/ZK STELLAR/open-stellar-passport"
+WIN="/mnt/c/Users/usuario/OneDrive/Documentos/ZK STELLAR/stellardefix"
 SRC="$WIN/contracts/agent-passport-validator"
 DST="$HOME/zk/agent-passport-validator"
 

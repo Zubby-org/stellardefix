@@ -16,7 +16,7 @@ if [ ! -d stellar-private-payments ]; then
   git clone --depth 1 https://github.com/NethermindEth/stellar-private-payments.git
 fi
 
-cp "$WIN/open-stellar-passport/build/verification_key.json" "$WORK/agent_vk.json"
+cp "$WIN/stellardefix/build/verification_key.json" "$WORK/agent_vk.json"
 
 cd stellar-private-payments
 export VERIFIER_VK_JSON="$WORK/agent_vk.json"
@@ -25,6 +25,6 @@ stellar contract build --package circom-groth16-verifier --out-dir "$WORK/out"
 
 echo "=== built artifacts ==="
 ls -la "$WORK/out"
-mkdir -p "$WIN/open-stellar-passport/contracts/verifier-wasm"
-cp "$WORK/out/"*.wasm "$WIN/open-stellar-passport/contracts/verifier-wasm/"
+mkdir -p "$WIN/stellardefix/contracts/verifier-wasm"
+cp "$WORK/out/"*.wasm "$WIN/stellardefix/contracts/verifier-wasm/"
 echo "BUILD_OK"

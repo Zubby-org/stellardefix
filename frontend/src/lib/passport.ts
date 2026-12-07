@@ -17,7 +17,7 @@ export const CONTRACTS = {
 };
 
 // Prefix with Vite's base URL so assets resolve under a sub-path deploy
-// (e.g. GitHub Pages at /open-stellar-passport/).
+// (e.g. GitHub Pages at /stellardefix/).
 const BASE = import.meta.env.BASE_URL;
 const ART = {
   circuit: `${BASE}zk/agent_passport.wasm`,
