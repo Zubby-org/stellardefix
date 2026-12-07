@@ -50,7 +50,7 @@
   "description": "Vite demo for Open Stellar Agent Passport: in-browser ZK proving and Stellar testnet verification.",
   "repository": {
     "type": "git",
-    "url": "https://github.com/leocagli/open-stellar-passport.git",
+    "url": "https://github.com/devzubby/stellardefix.git",
     "directory": "frontend"
   },
   "license": "Apache-2.0",
